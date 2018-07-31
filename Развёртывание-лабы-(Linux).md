@@ -23,7 +23,7 @@ sudo apt-get update
 sudo apt-get install dotnet-sdk-2.1.105
 ```
 
-### **3. Установка ngix для переброски портов:**
+### **3. Установка nginx для переброски портов:**
 ```sh
 sudo -s
 nginx=stable # use nginx=development for latest development version
