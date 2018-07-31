@@ -18,3 +18,6 @@ cd CryptoLabsService\bin\Release\netcoreapp2.0\
 ```sh
 dotnet CryptoLabsService.dll
 ```
+
+Будет доступен только localhost адрес, для проброски портов см настойку IIS.
+https://docs.microsoft.com/ru-ru/aspnet/core/host-and-deploy/iis/?view=aspnetcore-2.1&tabs=aspnetcore2x
