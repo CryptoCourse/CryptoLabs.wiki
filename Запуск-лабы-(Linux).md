@@ -26,6 +26,9 @@ dotnet publish --configuration Release
 cd ./CryptoLabsService/bin/Release/netcoreapp2.0
 dotnet ./CryptoLabsService.dll
 ```
+
+убеждаемся, что запустились на 5000 порту:
+
 ![](https://raw.githubusercontent.com/wiki/CryptoCourse/CryptoLabs/img/dotnetStart.PNG)
 
 ### 4. Провеем работу службы
