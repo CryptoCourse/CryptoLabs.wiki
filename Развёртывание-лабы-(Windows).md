@@ -11,7 +11,7 @@ https://www.microsoft.com/net/download/thank-you/dotnet-sdk-2.1.302-windows-x64-
 git clone https://github.com/CryptoCourse/CryptoLabs.git
 cd CryptoLabs\src\
 dotnet publish --configuration Release
-cd CryptoLab\bin\Release\netcoreapp2.0\
+cd CryptoLabsService\bin\Release\netcoreapp2.0\
 ```
 
 **Запуск:**
