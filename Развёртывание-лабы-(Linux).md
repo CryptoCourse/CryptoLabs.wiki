@@ -1,6 +1,8 @@
 Было решено использовать Linux Mint + self host для разворачивания стенда.
 
-Linux Mint Cin 19.
+Linux Mint Cin 19. 
+
+https://www.linuxmint.com/edition.php?id=254
 
 **Установка .net core**
 ```sh
