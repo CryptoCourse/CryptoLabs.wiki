@@ -4,13 +4,13 @@ Linux Mint Cin 19.
 
 https://www.linuxmint.com/edition.php?id=254
 
-**Установка Git**
+### **1. Установка Git**
 
 ```sh
 sudo apt install git
 ```
 
-**Установка .net core**
+### **2. Установка .net core**
 ```sh
 curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg
 sudo mv microsoft.gpg /etc/apt/trusted.gpg.d/microsoft.gpg
@@ -23,7 +23,7 @@ sudo apt-get update
 sudo apt-get install dotnet-sdk-2.1.105
 ```
 
-**Копипаста с гита, cборка и установка:**
+### **3. Копипаста с гита, cборка и установка:**
 ```sh
 git clone https://github.com/CryptoCourse/CryptoLabs.git
 cd ./CryptoLabs/src/
@@ -31,12 +31,12 @@ dotnet publish --configuration Release
 cd ./CryptoLabsService/bin/Release/netcoreapp2.0/
 ```
 
-**Запуск:**
+### **4. Запуск:**
 ```sh
 dotnet CryptoLabsService.dll
 ```
 
-Ссылки:
+### Ссылки:
 
 https://docs.microsoft.com/ru-ru/dotnet/core/linux-prerequisites?tabs=netcore2x
 
