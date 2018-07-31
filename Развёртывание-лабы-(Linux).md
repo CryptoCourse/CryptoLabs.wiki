@@ -4,6 +4,12 @@ Linux Mint Cin 19.
 
 https://www.linuxmint.com/edition.php?id=254
 
+**Установка Git**
+
+```sh
+sudo apt install git
+```
+
 **Установка .net core**
 ```sh
 curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg
