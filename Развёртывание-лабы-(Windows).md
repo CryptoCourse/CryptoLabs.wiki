@@ -1,7 +1,8 @@
 **Установка Git**
+
 https://gitforwindows.org/
 
-**Установка dotnet **
+**Установка dotnet**
 
 https://www.microsoft.com/net/download/thank-you/dotnet-sdk-2.1.302-windows-x64-installer
 
