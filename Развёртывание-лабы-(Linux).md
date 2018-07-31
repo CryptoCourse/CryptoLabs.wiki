@@ -28,7 +28,7 @@ sudo apt-get install dotnet-sdk-2.1.105
 git clone https://github.com/CryptoCourse/CryptoLabs.git
 cd ./CryptoLabs/src/
 dotnet publish --configuration Release
-cd ./CryptoLabsSerce/bin/Release/netcoreapp2.0/
+cd ./CryptoLabsService/bin/Release/netcoreapp2.0/
 ```
 
 **Запуск:**
