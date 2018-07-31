@@ -88,3 +88,7 @@ dotnet CryptoLabsService.dll
 https://docs.microsoft.com/ru-ru/dotnet/core/linux-prerequisites?tabs=netcore2x
 
 https://docs.microsoft.com/ru-ru/aspnet/core/host-and-deploy/linux-nginx?view=aspnetcore-2.1&tabs=aspnetcore2x
+
+Проброска портов к коде:
+
+https://github.com/aspnet/KestrelHttpServer/issues/639
