@@ -37,4 +37,4 @@ curl -i -H "Accept: application/json" -H "Content-Type: application/json" http:/
 ### 5. Выполняем лабу
 Стучимся на http://{ip}/api/
 
-см. докуметацию на API.
+см. [докуметацию на API](https://github.com/CryptoCourse/CryptoLabs/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-API).
