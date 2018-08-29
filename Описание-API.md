@@ -49,7 +49,7 @@ API всех лаб представляет собой REST API со следу
 
 
 Пример post запроса
-
+```
 POST http://192.168.130.133/api/values HTTP/1.1
 Connection: Keep-Alive
 Content-Type: application/json; charset=utf-8
@@ -57,3 +57,4 @@ Content-Length: 22
 Host: 192.168.130.133
 
 "HereIsSomeStringData"
+```
