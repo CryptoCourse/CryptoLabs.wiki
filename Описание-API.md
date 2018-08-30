@@ -48,6 +48,17 @@ API всех лаб представляет собой REST API со следу
 | `<challengeId>` | идентификатор задания
 
 
+Пример составления тестового post запроса на python
+
+```python
+import json
+import requests
+
+r = requests.post("http://192.168.130.133/api/values", data=json.dumps("HereIsSomeStringData"), headers = {'Content-Type': 'application/json'})
+print(r.status_code, r.reason)
+print(r.text)
+```
+
 Пример post запроса
 ```
 POST http://192.168.130.133/api/values HTTP/1.1
