@@ -1,3 +1,5 @@
+(ЭТО ДЕЛАТЬ НЕ НУЖНО ДЛЯ ВЫПОЛНЕНИЯ ЛАБЫ. ТО ЧТО НУЖНО [ТУТ](https://github.com/CryptoCourse/CryptoLabs/wiki/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%BB%D0%B0%D0%B1%D1%8B-(Linux)))
+
 Было решено использовать Linux Mint + self host для разворачивания стенда.
 
 Linux Mint Cin 19. 
