@@ -47,7 +47,7 @@ curl -i -H "Accept: application/json" -H "Content-Type: application/json" http:/
 ## Using self hosted service
 If you have locally installed [dotnet core 2.1](https://dotnet.microsoft.com/download/dotnet-core/2.1) you can run lab environment as local self hosted server.
 
-### 1. Download repository:
+### 1. Download the repository:
 
 ```cmd
 git clone https://github.com/CryptoCourse/CryptoLabs.git
