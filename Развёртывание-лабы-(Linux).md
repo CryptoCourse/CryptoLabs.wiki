@@ -1,11 +1,3 @@
-(ЭТО ДЕЛАТЬ НЕ НУЖНО ДЛЯ ВЫПОЛНЕНИЯ ЛАБЫ. ТО ЧТО НУЖНО [ТУТ](https://github.com/CryptoCourse/CryptoLabs/wiki/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%BB%D0%B0%D0%B1%D1%8B-(Linux)))
-
-Было решено использовать Linux Mint + self host для разворачивания стенда.
-
-Linux Mint Cin 19. 
-
-https://www.linuxmint.com/edition.php?id=254
-
 ### **1. Установка Git**
 
 ```sh
@@ -13,19 +5,27 @@ sudo apt install git
 ```
 
 ### **2. Установка .net core**
+https://docs.microsoft.com/ru-ru/dotnet/core/install/linux-ubuntu
+
+### **4. Копипаста с гита, cборка и установка:**
 ```sh
-curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg
-sudo mv microsoft.gpg /etc/apt/trusted.gpg.d/microsoft.gpg
-sudo sh -c 'echo "deb [arch=amd64] https://packages.microsoft.com/repos/microsoft-ubuntu-bionic-prod bionic main" > /etc/apt/sources.list.d/dotnetdev.list'
+git clone https://github.com/CryptoCourse/CryptoLabs.git
+cd ./CryptoLabs/src/
+dotnet publish --configuration Debug
+cd ./CryptoLabsService/bin/Debug/net6.0/publish
 ```
 
+### **5. Запуск:**
 ```sh
-sudo apt-get install apt-transport-https
-sudo apt-get update
-sudo apt-get install dotnet-sdk-2.1.105
+./CryptoLabsService
 ```
 
-### **3. Установка nginx для переброски портов:**
+Будет доступен только localhost адрес. Локальный порт будет указан в консоли.
+```sh
+Now listening on: http://localhost:50412
+```
+
+### **6 (ОПЦИОНАЛЬНО). Установка nginx для переброски портов:**
 ```sh
 sudo -s
 nginx=stable # use nginx=development for latest development version
@@ -66,23 +66,11 @@ server {
 sudo nginx -t 
 ```
 
-чтобы проверить синтаксис файлов конфигурации. Если проверка файла конфигурации прошла успешно, заставьте Nginx принять изменения, выполнив команду 
+чтобы проверить синтаксис файлов конфигурации. 
+Если проверка файла конфигурации прошла успешно, заставьте Nginx принять изменения, выполнив команду 
 
 ```sh
 sudo nginx -s reload
-```
-
-### **4. Копипаста с гита, cборка и установка:**
-```sh
-git clone https://github.com/CryptoCourse/CryptoLabs.git
-cd ./CryptoLabs/src/
-dotnet publish --configuration Release
-cd ./CryptoLabsService/bin/Release/netcoreapp2.0/
-```
-
-### **5. Запуск:**
-```sh
-dotnet CryptoLabsService.dll
 ```
 
 ### Ссылки:
