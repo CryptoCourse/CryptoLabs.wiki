@@ -7,7 +7,7 @@ sudo apt install git
 ### **2. Установка .net core**
 https://docs.microsoft.com/ru-ru/dotnet/core/install/linux-ubuntu
 
-### **4. Копипаста с гита, cборка и установка:**
+### **3. Копипаста с гита, cборка и установка:**
 ```sh
 git clone https://github.com/CryptoCourse/CryptoLabs.git
 cd ./CryptoLabs/src/
@@ -15,7 +15,7 @@ dotnet publish --configuration Debug
 cd ./CryptoLabsService/bin/Debug/net6.0/publish
 ```
 
-### **5. Запуск:**
+### **4. Запуск:**
 ```sh
 ./CryptoLabsService
 ```
@@ -25,7 +25,7 @@ cd ./CryptoLabsService/bin/Debug/net6.0/publish
 Now listening on: http://localhost:50412
 ```
 
-### **6 (ОПЦИОНАЛЬНО). Установка nginx для переброски портов:**
+### **5 (ОПЦИОНАЛЬНО). Установка nginx для переброски портов:**
 ```sh
 sudo -s
 nginx=stable # use nginx=development for latest development version
