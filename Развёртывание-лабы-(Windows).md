@@ -4,7 +4,7 @@ https://gitforwindows.org/
 
 ### 2. **Установка dotnet**
 
-https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
 ### 3. **Копипаста с гита, cборка и установка:**
 ```cmd
