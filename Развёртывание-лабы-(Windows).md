@@ -26,4 +26,4 @@ Now listening on: http://localhost:50412
 
 ### 5. **Хостинг в IIS** (опционально)
 Для проброски портов см настойку IIS.
-https://docs.microsoft.com/ru-ru/aspnet/core/host-and-deploy/iis/?view=aspnetcore-6.0
+https://learn.microsoft.com/ru-ru/aspnet/core/host-and-deploy/iis/
