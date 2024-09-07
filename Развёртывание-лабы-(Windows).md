@@ -11,7 +11,7 @@ https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 git clone https://github.com/CryptoCourse/CryptoLabs.git
 cd CryptoLabs\src\
 dotnet publish --configuration Debug
-cd CryptoLabsService\bin\Debug\net6.0\publish
+cd CryptoLabsService\bin\Debug\net8.0\publish
 ```
 
 ### 4. **Запуск:**
