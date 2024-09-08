@@ -6,7 +6,7 @@ docker build -t crypto_labs_image -f Dockerfile .
 
 Создание контейнера
 ```
-docker create -p 8080:80 --name crypto_labs --interactive crypto_labs_image
+docker create -p 8080:8080 --name crypto_labs --interactive crypto_labs_image
 ```
 
 Запуск контейнера
