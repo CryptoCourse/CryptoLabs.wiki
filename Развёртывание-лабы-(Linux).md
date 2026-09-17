@@ -12,7 +12,7 @@ https://docs.microsoft.com/ru-ru/dotnet/core/install/linux-ubuntu
 git clone https://github.com/CryptoCourse/CryptoLabs.git
 cd ./CryptoLabs/src/
 dotnet publish --configuration Debug
-cd ./CryptoLabsService/bin/Debug/net8.0/publish
+cd ./CryptoLabsService/bin/Debug/net10.0/publish
 ```
 
 ### **4. Запуск:**
